@@ -1,4 +1,4 @@
-# AEROTECHRUSSIA CLI
+# AEROTECHRUSSIA CLI 
 
 This CLI tool allows you to easily install all public and private AEROTECHRUSSIA repositories.
 
